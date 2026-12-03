@@ -1,6 +1,6 @@
 ---
 slug: fluss-tls-guide
-title: "Securing Apache Fluss with TLS: Encryption, mTLS, and Certificate Rotation"
+title: "Securing Apache Fluss with TLS"
 date: 2026-MM-DD
 authors: [morazow]
 tags: [guides]
